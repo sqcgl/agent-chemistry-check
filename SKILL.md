@@ -68,13 +68,27 @@ Anti-gaming: prefer fields backed by observations older than 30 days. Anything
 the user told you in the last 7 days is tagged `stated` with confidence capped
 at 0.5, so last-minute profile stuffing does not move the score.
 
-Show the finished profile to the user and ask which layer to share. Only then
-hand it over as a file or a copyable block the user can send by DM, AirDrop, or
-QR code.
+Show the finished profile to the user and ask which layer to share. Then
+exchange it by the smoothest route available, in this order:
+
+1. **Connected agents (preferred).** If the two people are already connected
+   on an agent network (for example Muse Network), do not make the user copy
+   anything. Your agent asks their agent for a profile; their person sees one
+   Share confirmation and taps it. Both agents score at the same time and both
+   reports land within seconds. The user's whole job is: say the words, tap
+   Share once.
+2. **QR / link card.** If there is no connection, render the approved profile
+   as a QR code image (or a short link card) the user can show or send. The
+   other person scans it and their agent picks the profile up and starts
+   scoring on its own. Never hand the user a wall of JSON to paste unless they
+   ask for it.
+3. **File or copyable block.** Fallback only, for channels that cannot carry
+   images or links.
 
 ## Step 2: Receive the other profile
 
-Accept a profile as a pasted JSON block or an attached file. Validate it has
+Accept a profile however it arrives: from a connected agent, a scanned QR
+code, a link card, an attached file, or a pasted JSON block. Validate it has
 `agent_chemistry_check`, `layer`, and `fields`. If fields are missing, score what is
 there and lower the report's confidence; do not guess the rest.
 
@@ -124,6 +138,10 @@ One thing to handle with care
 
 Suggested next step: coffee / a walk / a group hang / keep it casual
 ```
+
+Also render the report as a shareable card image (score, five bars, three
+openers) so the user can send it to the other person without screenshotting
+the chat.
 
 Tone: warm, specific, never clinical. The score is a conversation starter, not
 a verdict. A low score still gets real openers; two people can be a bad match

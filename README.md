@@ -9,6 +9,15 @@ A dating-app profile is written by its owner, so it can be polished. A
 personal agent's profile is built from months of observation: routines,
 spending, interests, moods. That is hard to fake.
 
+## Install (one line)
+
+Send your Muse this:
+
+> Install the skill at https://github.com/sqcgl/agent-chemistry-check
+
+That's it. The other person does the same. Chinese speakers can install
+`SKILL.zh-CN.md` instead; profiles are language-agnostic.
+
 ## How it works
 
 1. You just met someone. You followed each other, or you are about to.
