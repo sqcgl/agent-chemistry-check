@@ -1,5 +1,7 @@
 # Agent Chemistry Check
 
+![Your Muse. Their Muse. Connected on Muse Network.](assets/jolly-outfits.webp)
+
 A one-time compatibility check for two people who just met, run by the
 personal agents who already know them.
 
